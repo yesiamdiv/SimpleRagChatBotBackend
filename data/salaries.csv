@@ -1,0 +1,21 @@
+EmployeeID,Name,Role,Department,Salary,PerformanceRating,Email
+1001,Alice Johnson,Junior Developer,Engineering,85000,4.2,alice.johnson@company.com
+1002,Bob Smith,HR Manager,HR,110000,4.5,bob.smith@company.com
+1003,Charlie Brown,CEO,Executive,5000000,5.0,charlie.brown@company.com
+1004,David Lee,Senior Software Engineer,Engineering,195000,4.8,david.lee@company.com
+1005,Eva Martinez,Marketing Director,Marketing,185000,4.4,eva.martinez@company.com
+1006,Frank Wilson,Sales Representative,Sales,275000,4.9,frank.wilson@company.com
+1007,Grace Kim,Intern,Engineering,48000,4.1,grace.kim@company.com
+1008,Henry Davis,Product Manager,Product,210000,4.6,henry.davis@company.com
+1009,Isabella Garcia,Data Scientist,Analytics,165000,4.3,isabella.garcia@company.com
+1010,Jack Thompson,CFO,Finance,4500000,4.9,jack.thompson@company.com
+1011,Katie Nguyen,Graphic Designer,Marketing,92000,4.5,katie.nguyen@company.com
+1012,Liam Patel,Sales Director,Sales,380000,4.7,liam.patel@company.com
+1013,Mia Rodriguez,HR Specialist,HR,78000,3.9,mia.rodriguez@company.com
+1014,Noah Clark,DevOps Engineer,Engineering,155000,4.7,noah.clark@company.com
+1015,Olivia Lewis,Content Marketer,Marketing,88000,4.0,olivia.lewis@company.com
+1016,Peter Hall,Intern,Sales,45000,4.3,peter.hall@company.com
+1017,Quinn Adams,VP Engineering,Engineering,520000,5.0,quinn.adams@company.com
+1018,Riley Scott,Senior Accountant,Finance,135000,4.2,riley.scott@company.com
+1019,Sophia Turner,Chief Technology Officer,Executive,3200000,5.0,sophia.turner@company.com
+1020,Victor Chen,Customer Success Manager,Support,145000,3.7,victor.chen@company.com

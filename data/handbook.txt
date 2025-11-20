@@ -1,0 +1,63 @@
+# Company Employee Handbook
+
+**Effective Date:** January 1, 2026  
+**Version:** 2.4  
+**Issued by:** Human Resources Department  
+
+### Welcome to Apex Dynamics Inc.
+
+We are delighted to have you as part of the Apex Dynamics family. This handbook outlines the policies, procedures, and expectations that help us maintain a professional, inclusive, and productive workplace.
+
+### 1. Our Company Values
+
+At Apex Dynamics, we are guided by five core values:
+
+- **Integrity First** – We do the right thing, even when no one is watching.  
+- **Customer Obsession** – We exist to serve our clients with excellence.  
+- **Innovation Always** – We challenge the status quo and embrace calculated risk.  
+- **One Team, One Dream** – Collaboration and mutual respect drive our success.  
+- **Ownership Mindset** – Every employee acts like an owner of the company.
+
+These values are more than words on a wall; they are the foundation of every decision we make.
+
+### 2. Work Hours and Attendance
+
+Standard office hours are Monday through Thursday, 9:00 a.m. to 5:00 p.m., with a one-hour lunch break. On Fridays, employees may work remotely provided they remain available on Slack and email during core hours (10:00 a.m.–4:00 p.m.).  
+
+All employees are expected to be punctual and prepared for meetings. Repeated tardiness or unexplained absences may result in corrective action up to and including termination.
+
+### 3. Data Privacy & Security Policy
+
+Apex Dynamics treats all employee and company data with the highest level of confidentiality.
+
+- Salary information is strictly confidential. Employees are not permitted to view the compensation details of other colleagues under any circumstances.  
+- Accessing, discussing, or attempting to discover another employee’s pay, bonus, equity, or benefits is considered a serious breach of policy and will result in immediate disciplinary action, up to and including termination of employment.  
+- Sharing sensitive HR, financial, or payroll data via unsecured email, personal devices, chat applications, or any non-approved platform is strictly prohibited.  
+- All payroll and compensation data is stored in our secure HRIS platform (Workday) and may only be accessed by authorized HR and Finance personnel on a need-to-know basis.
+
+Breaches of data privacy will be investigated by the Information Security and Legal teams and may lead to civil or criminal penalties where applicable.
+
+### 4. Travel & Expense Policy
+
+Employees traveling on company business must adhere to the following guidelines:
+
+- Meal per diem: $75 total per day ($20 breakfast, $20 lunch, $35 dinner).  
+- Individual dinner expense may not exceed $50 unless pre-approved in writing by a VP or above.  
+- Alcohol is non-reimbursable under any circumstances.  
+- All expenses must be submitted via Concur within 14 days of incurrence with original itemized receipts.
+
+Failure to follow expense policy may result in denial of reimbursement and disciplinary measures.
+
+### 5. Anti-Harassment & Discrimination Policy
+
+Apex Dynamics maintains a zero-tolerance policy toward harassment, discrimination, bullying, or retaliation of any kind. This includes but is not limited to behavior based on race, color, religion, sex (including pregnancy), national origin, age, disability, genetic information, sexual orientation, gender identity, or any other protected characteristic.
+
+Employees who experience or witness prohibited conduct must report it immediately to HR, their manager, or through the anonymous Ethics Hotline (1-800-555-0199). All reports will be promptly and impartially investigated, and appropriate action will be taken. Retaliation against anyone who reports in good faith is itself a violation of policy and will be disciplined accordingly.
+
+### Acknowledgment
+
+By continuing employment with Apex Dynamics, you acknowledge that you have received, read, and agree to abide by the policies outlined in this handbook. The company reserves the right to modify these policies at its sole discretion with or without notice.
+
+Human Resources Department  
+Apex Dynamics Inc.  
+January 2026
