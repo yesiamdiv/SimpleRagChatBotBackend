@@ -1,0 +1,21 @@
+Name,Health_Plan,Dental,Vision,401k_Contribution,FSA
+Alice Johnson,Premium PPO,Yes,Yes,5%,2000
+Bob Smith,Premium PPO,Yes,Yes,6%,2500
+Charlie Brown,Premium PPO,Yes,Yes,10%,6000
+David Lee,Standard PPO,Yes,Yes,5%,1500
+Eva Martinez,Premium PPO,Yes,Yes,6%,2200
+Frank Wilson,Basic HMO,Yes,No,4%,1000
+Grace Kim,Basic HMO,No,No,2%,500
+Henry Davis,Premium PPO,Yes,Yes,6%,2500
+Isabella Garcia,Standard PPO,Yes,Yes,5%,1800
+Jack Thompson,Premium PPO,Yes,Yes,10%,5000
+Katie Nguyen,Standard PPO,Yes,Yes,4%,1200
+Liam Patel,Premium PPO,Yes,Yes,7%,3000
+Mia Rodriguez,Basic HMO,Yes,No,3%,700
+Noah Clark,Standard PPO,Yes,Yes,5%,1600
+Olivia Lewis,Basic HMO,Yes,No,3%,900
+Peter Hall,Basic HMO,No,No,2%,300
+Quinn Adams,Premium PPO,Yes,Yes,8%,3500
+Riley Scott,Standard PPO,Yes,Yes,5%,1600
+Sophia Turner,Premium PPO,Yes,Yes,10%,5000
+Victor Chen,Standard PPO,Yes,No,4%,1000

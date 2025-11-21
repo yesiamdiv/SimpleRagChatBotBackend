@@ -1,0 +1,237 @@
+# **Apex Dynamics Inc.
+
+Emergency Procedures Manual**
+**Effective Date:** January 1, 2026
+**Version:** 1.0
+**Issued by:** Workplace Safety & Facilities Department
+
+## **1. Purpose of This Document**
+
+This Emergency Procedures Manual provides clear guidance on how employees should respond during emergency situations to protect life, minimize injury, and ensure continuity of business operations. All employees are expected to familiarize themselves with these procedures and follow instructions from designated safety personnel.
+
+## **2. Emergency Response Priorities**
+
+In any emergency, the following priorities apply:
+
+1. **Life Safety** – Protect yourself and others from harm.
+2. **Contain the Threat** – Only if safe and trained to do so.
+3. **Notification** – Immediately alert emergency services and company leadership.
+4. **Evacuation or Shelter** – Based on the nature of the emergency.
+5. **Accountability** – Report to designated assembly points.
+6. **Continuity** – Resume operations only when cleared.
+
+# **3. Key Emergency Contacts**
+
+* **Emergency Services (Police/Fire/Ambulance): 911**
+* **Security Desk (24/7):** 555-0200
+* **Facilities Manager:** [facilities@apexdynamics.com](mailto:facilities@apexdynamics.com)
+* **HR Emergency Line:** [hr-emergency@apexdynamics.com](mailto:hr-emergency@apexdynamics.com)
+* **Ethics & Safety Hotline (Anonymous):** 1-800-555-0199
+* **Company Emergency Notification System:** Alerts via SMS, email, and Slack
+
+# **4. Emergency Roles & Responsibilities**
+
+### **4.1 All Employees**
+
+* Remain calm and follow instructions.
+* Know the location of:
+
+  * Exits
+  * Fire extinguishers
+  * First aid kits
+  * Assembly areas
+* Report suspicious activity or hazards immediately.
+* Do not use elevators during emergencies unless instructed.
+
+### **4.2 Floor Wardens**
+
+Appointed volunteers trained in emergency protocols. Duties include:
+
+* Directing evacuations or shelter-in-place
+* Assisting employees with mobility impairments
+* Conducting roll calls at assembly points
+* Communicating with emergency responders
+
+### **4.3 Managers**
+
+* Ensure team members understand procedures
+* Account for employees after evacuation
+* Report missing individuals immediately
+
+### **4.4 Facilities & Security**
+
+* Coordinate with emergency services
+* Shut down utilities when required
+* Secure hazardous materials
+* Manage building re-entry clearance
+
+# **5. Types of Emergencies & Procedures**
+
+## **5.1 Fire Emergency**
+
+**If you see fire or smoke:**
+
+1. **Pull the nearest fire alarm** and **call 911**.
+2. Warn others nearby and exit the area.
+3. **Use a fire extinguisher only if:**
+
+   * Fire is small
+   * You are trained
+   * You have a clear exit route
+4. **Evacuate immediately** using stairwells — do not use elevators.
+5. Go to the designated **Assembly Point A** outside the building.
+6. Do not re-enter until cleared by authorities.
+
+## **5.2 Medical Emergency**
+
+1. Call **911** immediately.
+2. Notify the **Security Desk (555-0200)**.
+3. Keep the individual comfortable and do not move them unless necessary.
+4. Provide first aid **only if trained**.
+5. Clear the area for emergency responders.
+6. Report the incident to HR within 24 hours.
+
+
+## **5.3 Severe Weather (Storms, Floods, High Winds)**
+
+**When notified by emergency alerts:**
+
+* Move away from windows and glass.
+* Shelter in interior rooms or designated safe zones.
+* Avoid elevators during power failure risks.
+* Follow instructions from local authorities via the company alert system.
+* Do not leave shelter until “all clear” is announced.
+
+## **5.4 Earthquake**
+
+1. **DROP** to your hands and knees.
+2. **COVER** your head and neck under a desk or table.
+3. **HOLD ON** until the shaking stops.
+4. Stay indoors; do not run outside.
+5. After shaking:
+
+   * Evacuate if alarms sound or if structural damage is visible.
+   * Avoid stairwells and elevators if damaged.
+6. Assemble at **Assembly Point B**.
+
+## **5.5 Power Outage**
+
+* Stay calm and remain where you are unless instructed otherwise.
+* Use mobile flashlights; do not use candles or open flames.
+* Save ongoing work and shut down equipment safely.
+* Follow updates via Slack (mobile) or SMS alerts.
+
+## **5.6 Chemical Spill or Hazardous Material Exposure**
+
+1. Evacuate the immediate area.
+2. Alert Security and Facilities.
+3. Do **not** attempt to clean spills.
+4. Move to fresh air if fumes are present.
+5. Wash affected skin with water for 15+ minutes.
+6. Call 911 if exposure is severe.
+
+## **5.7 Workplace Violence or Active Threat**
+
+If you see a weapon, threat, or violent individual:
+
+### **RUN**
+
+* Evacuate if you can safely do so.
+* Leave belongings behind.
+
+### **HIDE**
+
+* If escape is unsafe, lock doors, turn off lights, silence phones.
+
+### **FIGHT (Last Resort Only)**
+
+* Attempt to incapacitate the attacker using improvised objects.
+
+Call **911** as soon as it is safe.
+Follow instructions from law enforcement.
+
+## **5.8 Bomb Threat**
+
+If received by phone:
+
+* Stay calm
+* Keep the caller on the line
+* Record exact words, background noise, accent, tone
+* Notify Security immediately
+* Do not touch suspicious packages
+
+Evacuate only when instructed by authorities.
+
+## **5.9 IT or System Outage (Non-Security)**
+
+* Follow IT notifications via Slack
+* Save work frequently
+* Disconnect from VPN if instructed
+* Wait for official “all-clear” before reconnecting
+
+(This is not a cybersecurity section — those are addressed in IT Security Policy.)
+
+# **6. Evacuation Procedures**
+
+### **Before Evacuating**
+
+* Shut down equipment if safe
+* Take personal belongings only if immediately accessible
+* Assist coworkers needing support
+
+### **During Evacuation**
+
+* Use stairs
+* Stay with your team
+* Follow Floor Wardens
+
+### **After Reaching Assembly Area**
+
+* Check in with your manager/floor warden
+* Wait for official re-entry clearance
+
+# **7. Shelter-in-Place Procedures**
+
+Used during:
+
+* Toxic chemical release
+* External threat
+* Severe storms
+
+Steps:
+
+1. Go to interior rooms or designated safe zones
+2. Close doors and windows
+3. Turn off fans or HVAC if instructed
+4. Stay until notified by Emergency Services
+
+# **8. Communication Protocols**
+
+The company will send emergency updates via:
+
+* SMS
+* Email
+* Slack
+* PA system announcements
+* Emergency Notification App
+
+Employees must keep contact details updated in Workday.
+
+# **9. Post-Emergency Process**
+
+* Incident reports must be filed within **24 hours**.
+* HR and Facilities will conduct an investigation.
+* Critical incidents may require debrief sessions or counseling resources.
+* Operations resume only after official clearance.
+
+# **10. Training & Drills**
+
+* **Fire drills:** Twice per year
+* **Earthquake & severe weather exercises:** Annually
+* **Active threat training:** Mandatory e-learning module
+* **First aid & CPR:** Certification available for volunteers
+
+# **11. Acknowledgment**
+
+All employees must confirm they have read and understood this document as part of onboarding. Failure to follow emergency procedures may result in disciplinary action.
+

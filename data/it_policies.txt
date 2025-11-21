@@ -1,0 +1,222 @@
+# **INFORMATION TECHNOLOGY (IT) POLICIES**
+
+**Effective Date:** January 1, 2026
+**Version:** 1.0
+**Issued by:** Information Technology & Security Department
+
+## **1. Purpose and Scope**
+
+This IT Policies document defines the rules, standards, and responsibilities for all employees regarding the use of company technology resources. These policies apply to:
+
+* Full-time and part-time employees
+* Contractors and interns
+* Consultants, vendors, or third parties with system access
+
+Compliance is mandatory for maintaining system security, operational integrity, and data privacy.
+
+## **2. Acceptable Use of Technology**
+
+Company-issued devices and network resources must be used responsibly and primarily for business purposes.
+
+### **Permitted Use**
+
+* Accessing work email, collaboration tools, and company applications
+* Conducting research relevant to projects
+* Limited personal use (non-disruptive, non-commercial, and within reasonable time limits)
+
+### **Prohibited Use**
+
+* Downloading or distributing pirated software, media, or unauthorized applications
+* Accessing offensive, illegal, or inappropriate websites
+* Using company devices for political campaigning, personal commercial activity, or cryptocurrency mining
+* Connecting unapproved personal hardware (USB drives, external disks, IoT devices)
+
+Unauthorized use may lead to immediate removal of access and disciplinary action.
+
+## **3. Device Security Requirements**
+
+All company laptops, desktops, mobile devices, and tablets must comply with the following standards:
+
+### **Mandatory Controls**
+
+* Password or biometric authentication enabled
+* Auto-lock after 5 minutes of inactivity
+* Full-disk encryption enabled
+* IT-approved antivirus and endpoint protection installed
+* Screens must not be visible to unauthorized individuals in public spaces
+
+### **Personal Devices (BYOD)**
+
+Employees may use personal devices for work **only if**:
+
+* They install company security software (MDM)
+* The device meets IT’s minimum security standards
+* They agree to the possibility of remote wipe in case of loss or termination
+
+## **4. Password & Authentication Policy**
+
+To protect company assets, all users must follow strong authentication practices.
+
+### **Password Requirements**
+
+* Minimum 12 characters
+* At least one uppercase, one lowercase, one number, and one symbol
+* May not include personal information or company names
+* Must be changed every 90 days
+
+### **Multi-Factor Authentication (MFA)**
+
+MFA is required for:
+
+* Email and collaboration tools
+* VPN access
+* HR, Finance, and confidential systems
+* Any system containing customer or employee data
+
+Sharing passwords or authentication codes is strictly prohibited.
+
+## **5. Email & Communication Guidelines**
+
+All employees must use communication channels responsibly and securely.
+
+### **Email Usage**
+
+* Use company email for all business communication
+* Never send confidential data to personal email accounts
+* Be cautious with unsolicited attachments or suspicious links
+* Only approved distribution lists may be used for mass communication
+
+### **Messaging & Collaboration Tools**
+
+* Slack, Teams, or similar platforms must be used for work-related discussions
+* Do not share passwords, sensitive HR info, or security credentials in chat
+
+## **6. Data Protection & Storage**
+
+Employees must safeguard all forms of company information, including digital files, printed documents, and cloud data.
+
+### **Storage Rules**
+
+* Use only IT-approved cloud services (e.g., OneDrive, SharePoint)
+* Store confidential data in encrypted folders only
+* Do not store company data on personal drives or unapproved USB devices
+
+### **Prohibited Behaviors**
+
+* Uploading internal files to personal cloud accounts
+* Copying customer or employee data to unencrypted devices
+* Sharing documents via personal messaging apps
+
+## **7. Internet & Network Security**
+
+To maintain network integrity, employees must follow these guidelines:
+
+* All network access must occur through company Wi-Fi or VPN
+* Personal hotspots may be used only when VPN is active
+* Do not attempt to bypass security controls, firewalls, or monitoring systems
+* Report any instance of suspicious pop-ups, slow performance, or unexpected software installation
+
+## **8. Software & Application Policy**
+
+All software must be authorized and installed by IT.
+
+### **Allowed**
+
+* Applications available through the company software portal
+* Developer tools approved by Engineering leadership
+* Browser extensions vetted and approved by IT
+
+### **Not Allowed**
+
+* Torrent clients
+* Keyloggers or monitoring software
+* Hacking tools, scanning utilities, or network sniffers
+* AI or automation tools that access confidential data without approval
+
+Unauthorized software will be removed without notice.
+
+
+## **9. Remote Work & VPN Policy**
+
+Employees working remotely must protect company resources.
+
+### **Requirements**
+
+* Use company-issued laptop whenever possible
+* Enable VPN when accessing internal systems
+* Store devices securely when outside the office
+* Do not work on unsecured public Wi-Fi without VPN
+
+Employees must ensure remote workspaces are private and free from unauthorized access.
+
+
+## **10. Incident Reporting and Response**
+
+Employees must immediately report any IT-related incident, including:
+
+* Lost or stolen device
+* Unauthorized system access attempt
+* Phishing emails or suspected malware
+* Accidental sharing of sensitive data
+* System malfunction affecting work operations
+
+Reports should be submitted via:
+
+* IT Helpdesk Portal
+* [security@company.com](mailto:security@company.com)
+* Emergency Hotline (24/7): 1-800-555-ITSEC
+
+Quick reporting helps minimize damage and ensures proper investigation.
+
+
+## **11. Hardware Management**
+
+All hardware remains property of the company.
+
+### **Issuance**
+
+Employees must sign the Asset Acknowledgment Form upon receiving equipment.
+
+### **Care**
+
+* Keep devices free from physical damage
+* Do not modify or open hardware without IT approval
+* Report hardware issues promptly
+
+### **Return**
+
+All equipment must be returned:
+
+* On the last working day of employment
+* When IT requests replacement or upgrades
+
+Unreturned or damaged equipment may result in payroll deductions or legal action.
+
+
+## **12. Monitoring & Privacy Notice**
+
+To ensure network security and compliance, the company may monitor:
+
+* Emails and messages sent through company accounts
+* Web activity and browsing logs
+* File access and download history
+* Device security status
+* Network traffic within the corporate environment
+
+Employees should not expect privacy on company-owned devices or accounts.
+
+
+## **13. Policy Violations & Consequences**
+
+Violation of IT policies may lead to:
+
+* Warning or mandatory retraining
+* Suspension of system access
+* Formal disciplinary action
+* Termination for serious or repeated violations
+* Legal consequences for criminal misuse of technology
+
+
+## **Acknowledgment**
+
+By using company devices or accessing company networks, you confirm that you have read, understood, and agree to comply with these IT Policies.

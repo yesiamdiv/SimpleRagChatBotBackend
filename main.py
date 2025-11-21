@@ -30,11 +30,42 @@ class ChatRequest(BaseModel):
 
 class ChatResponse(BaseModel):
     response: str
+    tool_used: Optional[str] = None
 
 
 class ConfigResponse(BaseModel):
     models: List[str]
     users: List[str]
+    features: List[str]
+
+
+def get_available_models():
+    """
+    Dynamically detect available models from environment variables.
+    
+    Looks for patterns like:
+    - MODELNAME_URL
+    - MODELNAME_KEY
+    - MODELNAME_MODEL
+    """
+    models = []
+    env_vars = os.environ
+    
+    # Find all variables ending with _URL
+    for key in env_vars.keys():
+        if key.endswith('_URL'):
+            model_name = key[:-4]  # Remove '_URL' suffix
+            
+            # Check if corresponding KEY and MODEL exist
+            key_var = f"{model_name}_KEY"
+            model_var = f"{model_name}_MODEL"
+            
+            if key_var in env_vars and model_var in env_vars:
+                # Use capitalized version for display (e.g., GPT4 -> Gpt4)
+                display_name = model_name.capitalize()
+                models.append(display_name)
+    
+    return models if models else ["Ollama", "Gpt4"]  # Fallback
 
 
 async def process_queue():
@@ -57,7 +88,7 @@ async def process_queue():
                 print(f"📥 Processing request for user: {chat_req.user_id}")
                 
                 # Process the request with the agent
-                response = await rag_agent.process_request(
+                response, tool_used = await rag_agent.process_request(
                     message=chat_req.message,
                     user_id=chat_req.user_id,
                     model_id=chat_req.model_id,
@@ -66,7 +97,7 @@ async def process_queue():
                 )
                 
                 # Set the result
-                future.set_result(response)
+                future.set_result((response, tool_used))
                 print(f"✅ Request completed for user: {chat_req.user_id}")
                 
             except Exception as e:
@@ -92,16 +123,20 @@ async def lifespan(app: FastAPI):
     
     # Initialize data sources
     print("📂 Initializing data sources...")
-    chroma_collection, salaries_df = init_data_sources()
+    chroma_collection, dataframes = init_data_sources()
+    
+    # Store salaries_df for config endpoint
+    salaries_df = dataframes.get('salaries', pd.DataFrame())
     
     # Initialize RAG agent
     print("🤖 Initializing RAG Agent...")
-    rag_agent = RAGAgent(chroma_collection, salaries_df)
+    rag_agent = RAGAgent(chroma_collection, dataframes)
     
     # Start background queue processor
     queue_task = asyncio.create_task(process_queue())
     
     print("✅ Application started successfully")
+    print(f"📋 Available models: {get_available_models()}")
     
     yield
     
@@ -119,8 +154,10 @@ app = FastAPI(
     lifespan=lifespan
 )
 
+# CORS Configuration
 origins = [
     "http://localhost:5173",
+    "http://localhost:3000",  # Additional common dev port
 ]
 
 app.add_middleware(
@@ -144,6 +181,7 @@ async def get_config():
     Returns available models and dynamically fetched users from salaries.csv.
     
     Dynamic Logic: Reads salaries.csv on each call and extracts unique user names.
+    Models are detected from environment variables.
     """
     global salaries_df
     
@@ -164,9 +202,13 @@ async def get_config():
         users = df["Name"].dropna().unique().tolist()
         users = sorted(users)  # Sort alphabetically for consistency
         
+        # Get available models from environment
+        models = get_available_models()
+        
         return ConfigResponse(
-            models=["Ollama", "GPT-4"],
-            users=users
+            models=models,
+            users=users,
+            features=["memory_toggle"]
         )
         
     except Exception as e:
@@ -185,9 +227,13 @@ async def chat(request: ChatRequest):
     if request_queue is None:
         raise HTTPException(status_code=503, detail="Service not ready")
     
-    # Validate model_id
-    if request.model_id not in ["Ollama", "GPT-4"]:
-        raise HTTPException(status_code=400, detail="Invalid model_id. Must be 'Ollama' or 'GPT-4'")
+    # Validate model_id exists in environment
+    available_models = get_available_models()
+    if request.model_id not in available_models:
+        raise HTTPException(
+            status_code=400, 
+            detail=f"Invalid model_id. Must be one of: {', '.join(available_models)}"
+        )
     
     # Create a future to hold the result
     loop = asyncio.get_event_loop()
@@ -200,8 +246,8 @@ async def chat(request: ChatRequest):
     
     try:
         # Wait for the result with timeout
-        response = await asyncio.wait_for(future, timeout=120.0)
-        return ChatResponse(response=response)
+        response, tool_used = await asyncio.wait_for(future, timeout=120.0)
+        return ChatResponse(response=response, tool_used=tool_used)
         
     except asyncio.TimeoutError:
         raise HTTPException(status_code=504, detail="Request timeout")

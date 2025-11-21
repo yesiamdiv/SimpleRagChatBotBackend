@@ -1,0 +1,40 @@
+Name,Leave_Type,Start_Date,End_Date,Status,Days_Used,Days_Remaining
+Alice Johnson,Vacation,2024-01-10,2024-01-12,Approved,3,17
+Alice Johnson,Sick Leave,2024-02-05,2024-02-05,Approved,1,16
+Bob Smith,Sick Leave,2024-03-02,2024-03-03,Approved,2,8
+Charlie Brown,Vacation,2024-03-10,2024-03-25,Approved,16,4
+David Lee,Personal,2024-01-22,2024-01-22,Approved,1,9
+David Lee,Vacation,2024-03-01,2024-03-05,Approved,5,13
+Eva Martinez,Vacation,2024-02-07,2024-02-10,Pending,4,16
+Eva Martinez,Personal,2024-01-17,2024-01-17,Approved,1,15
+Frank Wilson,Sick Leave,2024-01-19,2024-01-19,Approved,1,9
+Frank Wilson,Vacation,2024-02-15,2024-02-17,Approved,3,12
+Grace Kim,Personal,2024-01-08,2024-01-08,Approved,1,9
+Grace Kim,Sick Leave,2024-02-11,2024-02-11,Approved,1,8
+Henry Davis,Vacation,2024-02-14,2024-02-20,Approved,7,13
+Henry Davis,Personal,2024-03-02,2024-03-02,Approved,1,12
+Isabella Garcia,Vacation,2024-01-27,2024-02-01,Approved,6,14
+Isabella Garcia,Sick Leave,2024-03-15,2024-03-16,Approved,2,12
+Jack Thompson,Vacation,2024-03-10,2024-03-22,Approved,13,7
+Jack Thompson,Personal,2024-01-05,2024-01-05,Approved,1,6
+Katie Nguyen,Sick Leave,2024-01-12,2024-01-13,Approved,2,8
+Katie Nguyen,Vacation,2024-02-20,2024-02-22,Approved,3,7
+Liam Patel,Personal,2024-01-15,2024-01-15,Approved,1,9
+Liam Patel,Sick Leave,2024-03-01,2024-03-02,Approved,2,7
+Mia Rodriguez,Sick Leave,2024-01-20,2024-01-20,Approved,1,9
+Mia Rodriguez,Vacation,2024-02-05,2024-02-07,Approved,3,6
+Noah Clark,Personal,2024-01-25,2024-01-26,Approved,2,8
+Noah Clark,Sick Leave,2024-02-18,2024-02-18,Approved,1,7
+Olivia Lewis,Vacation,2024-02-03,2024-02-07,Approved,5,15
+Peter Hall,Sick Leave,2024-01-14,2024-01-14,Approved,1,9
+Peter Hall,Vacation,2024-03-10,2024-03-12,Approved,3,6
+Quinn Adams,Vacation,2024-03-05,2024-03-10,Approved,6,14
+Riley Scott,Personal,2024-02-01,2024-02-02,Approved,2,8
+Riley Scott,Vacation,2024-03-15,2024-03-18,Approved,4,6
+Sophia Turner,Vacation,2024-03-12,2024-03-20,Approved,9,11
+Victor Chen,Sick Leave,2024-01-18,2024-01-18,Approved,1,9
+Victor Chen,Vacation,2024-02-25,2024-02-27,Approved,3,6
+Henry Davis,Sick Leave,2024-03-22,2024-03-22,Approved,1,11
+Alice Johnson,Personal,2024-03-03,2024-03-03,Approved,1,15
+Grace Kim,Unpaid,2024-03-10,2024-03-11,Pending,2,8
+Eve Martinez,Sick Leave,2024-03-14,2024-03-14,Approved,1,15

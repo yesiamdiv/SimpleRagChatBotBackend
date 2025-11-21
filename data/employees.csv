@@ -1,0 +1,21 @@
+Name,Email,Phone,Department,Role,Manager,Start_Date,Location
+Alice Johnson,alice.johnson@company.com,555-1001,Engineering,Junior Developer,David Lee,2021-04-12,San Francisco
+Bob Smith,bob.smith@company.com,555-1002,HR,HR Manager,Charlie Brown,2018-06-01,San Francisco
+Charlie Brown,charlie.brown@company.com,555-1003,Executive,CEO,,2015-01-01,San Francisco
+David Lee,david.lee@company.com,555-1004,Engineering,Senior Software Engineer,Quinn Adams,2019-09-15,Remote
+Eva Martinez,eva.martinez@company.com,555-1005,Marketing,Marketing Director,Jack Thompson,2020-03-22,New York
+Frank Wilson,frank.wilson@company.com,555-1006,Sales,Sales Representative,Liam Patel,2022-02-10,Chicago
+Grace Kim,grace.kim@company.com,555-1007,Engineering,Intern,David Lee,2023-07-01,Remote
+Henry Davis,henry.davis@company.com,555-1008,Product,Product Manager,Sophia Turner,2020-11-17,San Francisco
+Isabella Garcia,isabella.garcia@company.com,555-1009,Analytics,Data Scientist,Eva Martinez,2021-08-20,New York
+Jack Thompson,jack.thompson@company.com,555-1010,Finance,CFO,Charlie Brown,2017-02-14,San Francisco
+Katie Nguyen,katie.nguyen@company.com,555-1011,Marketing,Graphic Designer,Eva Martinez,2022-05-18,New York
+Liam Patel,liam.patel@company.com,555-1012,Sales,Sales Director,Jack Thompson,2019-12-01,Chicago
+Mia Rodriguez,mia.rodriguez@company.com,555-1013,HR,HR Specialist,Bob Smith,2021-06-05,San Francisco
+Noah Clark,noah.clark@company.com,555-1014,Engineering,DevOps Engineer,Quinn Adams,2020-10-10,Remote
+Olivia Lewis,olivia.lewis@company.com,555-1015,Marketing,Content Marketer,Eva Martinez,2022-09-01,New York
+Peter Hall,peter.hall@company.com,555-1016,Sales,Intern,Liam Patel,2023-07-15,Chicago
+Quinn Adams,quinn.adams@company.com,555-1017,Engineering,VP Engineering,Sophia Turner,2016-04-22,San Francisco
+Riley Scott,riley.scott@company.com,555-1018,Finance,Senior Accountant,Jack Thompson,2019-03-03,San Francisco
+Sophia Turner,sophia.turner@company.com,555-1019,Executive,CTO,Charlie Brown,2016-01-10,San Francisco
+Victor Chen,victor.chen@company.com,555-1020,Support,Customer Success Manager,Riley Scott,2020-02-25,Remote

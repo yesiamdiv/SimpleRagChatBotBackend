@@ -4,16 +4,50 @@ import sys
 import shutil
 import platform
 
-ENV_EXAMPLE = """# Backend environment example
-# OpenAI Configuration
-OPENAI_API_KEY=sk-your-openai-api-key-here
+ENV_EXAMPLE = """
+# OpenAI GPT-4
+GPT4_URL=https://api.openai.com/v1
+GPT4_KEY=sk-proj-xxxxx
+GPT4_MODEL=gpt-4
+GPT4_TYPE=openai
 
-# Ollama Configuration
-OLLAMA_BASE_URL=http://localhost:11434
+# Google Gemini
+GEMINI_URL=https://generativelanguage.googleapis.com/v1beta
+GEMINI_KEY=AIzaSyxxxxx
+GEMINI_MODEL=gemini-2.0-flash-lite
+GEMINI_TYPE=openai
 
-# Application Configuration
-HOST=0.0.0.0
-PORT=8000
+# Anthropic Claude
+CLAUDE_URL=https://api.anthropic.com/v1
+CLAUDE_KEY=sk-ant-xxxxx
+CLAUDE_MODEL=claude-3-sonnet-20240229
+CLAUDE_TYPE=openai
+
+# Any OpenAI-compatible API
+# CUSTOM_URL=https://your-api.com/v1
+# CUSTOM_KEY=your-key
+# CUSTOM_MODEL=your-model-name
+# CUSTOM_TYPE=openai
+ 
+# Ollama Models (Local) - Use TYPE=ollama to explicitly mark
+
+# Llama 3.1 - Best for function calling
+LLAMA31_URL=http://localhost:11434
+LLAMA31_KEY=not-needed
+LLAMA31_MODEL=llama3.1
+LLAMA31_TYPE=ollama
+
+# Mistral Nemo - Alternative option
+MISTRAL_URL=http://localhost:11434
+MISTRAL_KEY=not-needed
+MISTRAL_MODEL=mistral-nemo
+MISTRAL_TYPE=ollama
+
+# Qwen 2.5 - Another good option
+QWEN_URL=http://localhost:11434
+QWEN_KEY=not-needed
+QWEN_MODEL=qwen2.5
+QWEN_TYPE=ollama
 """
 
 # OPTIONAL: If you want to force Python 3.11, set this
@@ -104,6 +138,7 @@ def install_requirements(venv_dir='venv', req_file='requirements.txt'):
 # Running Main Application
 # --------------------------------------------------------------------------- #
 
+# In setup.py, modify run_main function:
 def run_main(venv_dir='venv', main_file='main.py'):
     main_path = Path(main_file)
     if not main_path.exists():
@@ -111,9 +146,10 @@ def run_main(venv_dir='venv', main_file='main.py'):
         return
 
     venv_python = get_venv_python(venv_dir)
-    print(f"Launching backend using {venv_python}...\n")
+    print(f"Launching backend with pymon using {venv_python}...\n")
 
-    subprocess.run([venv_python, str(main_path)], check=False)
+    # Use pymon instead of direct python
+    subprocess.run([venv_python, "-m", "pymon", str(main_path)], check=False)
 
 
 # --------------------------------------------------------------------------- #
